@@ -12,6 +12,6 @@ def test_func():
     case 3:
       print(2)
 
-# new stuff
+# new stuff 6
 
 test_func()
